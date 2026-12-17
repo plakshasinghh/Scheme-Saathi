@@ -5,6 +5,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6)
 ![Runtime dependencies](https://img.shields.io/badge/runtime%20dependencies-0-brightgreen)
 
+
 A voice-friendly, offline-first web app that tells people which Indian government schemes they may qualify for, in **English and Hindi**.
 
 Many people never claim benefits they are entitled to, because the rules are scattered across PDFs and portals, mostly in English. Scheme Saathi asks a few simple questions and explains the result in plain language, with the documents needed, how to apply, and a link to the official source for every scheme.
