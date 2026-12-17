@@ -1,0 +1,27 @@
+{
+  "name": "scheme-saathi",
+  "version": "0.1.0",
+  "description": "Voice-friendly, offline-first helper that matches people to Indian government schemes using a deterministic rules engine.",
+  "private": true,
+  "type": "module",
+  "keywords": ["government-schemes", "india", "civic-tech", "pwa", "typescript", "rules-engine", "hindi"],
+  "engines": {
+    "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+  },
+  "scripts": {
+    "build": "esbuild src/engine.ts --bundle --format=esm --outfile=public/engine.js",
+    "start": "npm run build && tsx src/server.ts",
+    "dev": "npm run build && tsx watch src/server.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm run build && npm test"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
